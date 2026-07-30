@@ -14,7 +14,6 @@
   - 담당자가 독립적으로 개발 후 PR을 통해 develop에 반영
   - 예: `feature/#9-order_domain_entity`, `feature/#36-offer_accepted_event`
 
-<br>
 
 #### Branch Flow
 1. **Develop 기준 Feature Branch 생성**
@@ -36,7 +35,6 @@
    - 검증 완료된 develop 기준으로 배포
    - `develop → Build & Test → Deploy` 흐름을 CI/CD로 자동화
 
-<br>
 
 #### 운영 방향
 - PR은 단순 병합 과정이 아니라, 구현 방식과 설계 의도를 공유하고 팀의 코드 품질 기준을 맞추는 과정으로 활용
