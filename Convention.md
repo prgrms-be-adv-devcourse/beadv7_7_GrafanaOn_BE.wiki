@@ -9,7 +9,7 @@
 - **develop**
   - 기능 개발이 통합되는 브랜치
   - 여러 feature 브랜치가 merge되는 기준
-- **feature/\***
+- **feature/#이슈번호**
   - 기능 단위 개발 브랜치
   - 담당자가 독립적으로 개발 후 PR을 통해 develop에 반영
   - 예: `feature/#9-order_domain_entity`, `feature/#36-offer_accepted_event`
