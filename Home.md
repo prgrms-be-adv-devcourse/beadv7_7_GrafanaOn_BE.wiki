@@ -19,7 +19,7 @@
 
 ## 협업 툴
 - Github Projects
-- Notion, Slack
+- Notion, Slack, Figma
 
 ## 컨벤션
 - [git-flow](https://github.com/prgrms-be-adv-devcourse/beadv7_7_GrafanaOn_BE/wiki/Convention)
