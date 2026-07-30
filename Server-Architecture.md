@@ -1,7 +1,7 @@
 저희는 모범 사례를 그대로 따르기보다, 주어진 인프라 제약 안에서 **비용 효율성 · 무중단 배포 · 확장성**을 확보하는 방향으로 서버 아키텍처를 설계했습니다.
 
 
-<img width="950" height="600" alt="image" src="https://github.com/user-attachments/assets/ca3af5f0-2582-4c39-a237-e313c7656339" />
+<img width="1073" height="498" alt="Server Architecture" src="https://github.com/user-attachments/assets/845d9805-376f-4a3f-be67-73f91b74d6f6" />
 
 ##
 
