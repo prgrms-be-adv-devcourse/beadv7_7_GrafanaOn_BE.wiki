@@ -1,9 +1,9 @@
 ### Entity Relationship Diagram
 
-<img width="1467" height="1579" alt="Entity Relationship Diagram 1" src="https://github.com/user-attachments/assets/4dec0c97-a158-4125-a47c-be94d7d34803" />
+<img width="1100" height="710" alt="Entity Relationship Diagram 1" src="https://github.com/user-attachments/assets/4dec0c97-a158-4125-a47c-be94d7d34803" />
 
 
-<img width="2268" height="999" alt="Entity Relationship Diagram 2" src="https://github.com/user-attachments/assets/b717f4e0-e189-4fa6-8597-7ed51dd3a8dc" />
+<img width="1168" height="610" alt="Entity Relationship Diagram 2" src="https://github.com/user-attachments/assets/b717f4e0-e189-4fa6-8597-7ed51dd3a8dc" />
 
 ### ERD 설계 의도 및 핵심 전략
 - DDD 애그리거트(Aggregate) 개념 반영 → 도메인 간 결합도 최소화, 서비스 확장성·독립성 극대화
