@@ -14,7 +14,7 @@
 - [플로우차트](https://github.com/prgrms-be-adv-devcourse/beadv7_7_GrafanaOn_BE/wiki/Flow-Chart)
 
 ## 트러블슈팅
-- 프로젝트 진행하며 어려웠던 부분과 해결 과정
+- [프로젝트 진행하며 어려웠던 부분과 해결 과정](https://github.com/prgrms-be-adv-devcourse/beadv7_7_GrafanaOn_BE/wiki/프로젝트-진행하며-어려웠던-부분과-해결-과정)
 - 개인별로 도전적이었던 부분과 성장 포인트
 
 ## 협업 툴
